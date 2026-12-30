@@ -6,7 +6,7 @@ RUN npm ci
 COPY web/ ./
 RUN npm run build
 
-FROM golang:1.27.3-alpine AS go-builder
+FROM golang:1.27.5-alpine AS go-builder
 WORKDIR /app
 RUN apk add --no-cache protobuf
 COPY go.mod go.sum ./
